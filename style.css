@@ -841,3 +841,20 @@ footer p{
         border-radius: 22px 22px 22px 8px;
     }
 }
+.view-btn {
+    display: inline-block;
+    background: #203ee8;
+    color: white;
+    padding: 17px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.view-btn:hover {
+    background: #142bb5;
+    transform: scale(1.05);
+}
