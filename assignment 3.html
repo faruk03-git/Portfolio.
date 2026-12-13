@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Assignment 3</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; padding: 15px; }
+.con {
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+}
+.header, .footer {
+    height: 20%;
+    background-color: teal;
+    border: 2px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+.header { position: relative; }
+.heading {
+    position: absolute;
+    top: 5px;
+    left: 8px;
+    color: black;
+    font-size: 14px;
+}
+.center { height: 60%; display: flex; }
+.left {
+    width: 20%;
+    background-color: burlywood;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+.right {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+}
+.top {
+    height: 50%;
+    background-color: violet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+.bottom { height: 50%; display: flex; }
+.b1, .b2 {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+.b1 { background-color: blue; color: white; }
+.b2 { background-color: yellowgreen; }
+</style>
+</head>
+<body>
+<div class="con">
+    <div class="header">
+        <span class="heading">FLEX BOX</span>
+        HEADER
+    </div>
+    <div class="center">
+        <div class="left">LEFT</div>
+        <div class="right">
+            <div class="top">TOP</div>
+            <div class="bottom">
+                <div class="b1">LEFT</div>
+                <div class="b2">RIGHT</div>
+            </div>
+        </div>
+    </div>
+    <div class="footer">FOOTER</div>
+</div>
+</body>
+</html>
